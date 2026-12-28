@@ -1,0 +1,22 @@
+manifestVersion: 1
+name: "@dodgy-cloud/cloudflare-resource-inventory"
+version: "2026.12.28.1"
+description: |
+  Inventories what a Cloudflare API token can see, across every account and
+  zone, into JSON and CSV files that keep their history: DNS records, zone
+  settings, rulesets, certificates, tunnels, Access, Workers, Pages, R2 and
+  more. Read-only. What the token may not read is reported as denied, with the
+  permission to add.
+license: MIT
+repository: https://github.com/tgmux/swamp-cloudflare-resource-inventory
+labels:
+  - cloudflare
+  - inventory
+  - dns
+  - security
+  - csv
+behaviors:
+  - cloudflare_resource_inventory.ts
+additionalFiles:
+  - README.md
+  - LICENSE
